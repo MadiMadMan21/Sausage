@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Fun Link</title>
+</head>
+<body>
+    <h1>Click the link below:</h1>
+    <a href="#" id="funLink">Click me!</a>
+
+    <script>
+        const link = document.getElementById("funLink");
+        link.addEventListener("click", function(event) {
+            event.preventDefault();
+            alert("You're a sausage!");
+        });
+    </script>
+</body>
+</html>
